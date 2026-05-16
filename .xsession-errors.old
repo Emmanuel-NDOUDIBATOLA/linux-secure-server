@@ -1,0 +1,33 @@
+dbus-update-activation-environment: setting DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus
+dbus-update-activation-environment: setting DISPLAY=:0
+dbus-update-activation-environment: setting XAUTHORITY=/home/student/.Xauthority
+/etc/X11/Xsession.d/30x11-common_xresources: line 16: has_option: command not found
+/etc/X11/Xsession.d/50x11-common_determine-startup: line 10: has_option: command not found
+dbus-update-activation-environment: setting XDG_DATA_DIRS=/usr/share/xfce4:/usr/local/share:/usr/share:/var/lib/snapd/desktop
+dbus-update-activation-environment: setting QT_ACCESSIBILITY=1
+/etc/X11/Xsession.d/90x11-common_ssh-agent: line 9: has_option: command not found
+** Message: 14:42:22.447: Failed to fetch _NET_NUMBER_OF_DESKTOPS; assuming 1
+** Message: 14:42:22.447: Failed to get _NET_WORKAREA; using full screen dimensions
+** Message: 14:42:22.447: Failed to fetch _NET_CURRENT_DESKTOP; assuming 0
+** Message: 14:42:22.447: Failed to fetch _NET_CURRENT_DESKTOP; assuming 0
+/usr/bin/iceauth:  creating new authority file /run/user/1000/ICEauthority
+gpg-agent: a gpg-agent is already running - not starting a new one
+** Message: 14:42:23.889: Failed to fetch _NET_CURRENT_DESKTOP; assuming 0
+
+(xfwm4:1878): xfwm4-WARNING **: 14:42:24.732: Unsupported GL renderer (llvmpipe (LLVM 21.1.8, 128 bits)).
+
+(polkit-mate-authentication-agent-1:2016): GLib-CRITICAL **: 14:42:30.286: g_variant_new_string: assertion 'string != NULL' failed
+
+(polkit-mate-authentication-agent-1:2016): polkit-mate-1-WARNING **: 14:42:30.293: Failed to register client: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name org.gnome.SessionManager was not provided by any .service files
+
+(xfdesktop:1940): GLib-GObject-CRITICAL **: 14:42:34.414: g_object_get_qdata: assertion 'G_IS_OBJECT (object)' failed
+
+(xfdesktop:1940): GLib-GIO-CRITICAL **: 14:42:34.422: g_file_get_path: assertion 'G_IS_FILE (file)' failed
+** Message: 14:42:34.422: Failed to load image file '(null)': Error opening file /usr/share/xfce4/backdrops/xubuntu-wallpaper.png: No such file or directory
+_IceTransSocketUNIXConnect: Cannot connect to non-local host stserveur
+_IceTransSocketUNIXConnect: Cannot connect to non-local host stserveur
+Warning: Tried to connect to session manager, Could not open network socket
+thunar-volman: Périphérique USB de type « usb » non pris en charge.
+thunar-volman: Périphérique USB de type « usbhid » non pris en charge.
+
+(xfdesktop:1940): libxfce4ui-WARNING **: 23:59:35.778: ICE I/O Error

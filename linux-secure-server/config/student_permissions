@@ -1,0 +1,4 @@
+student ALL=(ALL) NOPASSWD: /usr/bin/systemctl restart webservice
+student ALL=(ALL) /usr/bin/apt update
+student ALL=(ALL) /usr/bin/apt upgrade
+
